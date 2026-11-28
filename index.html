@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Записи</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="top">
+            <h1>mood diary</h1>
+        </div>
+        <div class="bot">
+            <a href="index.html">Записи</a>
+            <a href="stat.html">Статистика</a>
+            <a href="calendar.html">Календарь</a>
+            <!-- <a href="more.html">Больше</a> -->
+        </div>
+    </header>
+    <main>
+        <div id="today">
+        </div>
+
+        <div id="feeling" class="card">
+            <p id="todayfeeling">Ваше настроение сегодня?</p>
+            <div id="img-cont">
+            <img src="media/VERYHAPPY.png" alt="" class="moodImg">
+            <img src="media/HAPPY.png" alt="" class="moodImg">
+            <img src="media/NEUTRAL.png" alt="" class="moodImg">
+            <img src="media/SAD.png" alt="" class="moodImg">
+            <img src="media/AWFUL.png" alt="" class="moodImg">
+        </div>
+            <div id="mood"></div>
+            <div id="mood-result"></div>
+        </div>
+
+        <div class="card2">
+
+        <div id="write" class="card write-card">
+        <textarea name="" id="writeFeeling" placeholder="Напишите, как прошел ваш день..."></textarea>
+        <button id="writeBtn" class="save-btn">Сохранить</button>
+        </div>
+        <div id="write-result"></div>
+    </div>
+    </main>
+    <footer></footer>
+</body>
+</html>

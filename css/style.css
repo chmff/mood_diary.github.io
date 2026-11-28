@@ -1,0 +1,207 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f7f7;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+header .top {
+    width: 100%;
+    padding: 15px 20px;
+    text-align: left;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+header .top h1 {
+    margin: 0;
+    font-size: 20px;
+    color: #00178F;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+header .bot {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    padding: 12px 20px;
+    background-color: #fafafa;
+}
+
+header .bot a {
+    text-decoration: none;
+    color: #4B96FF;
+    font-weight: 600;
+    font-size: 15px;
+    transition: color 0.2s;
+}
+
+header .bot a:hover {
+    color: #FF708C;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+#today {
+    padding-top: 10px;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 120px;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.card2 {
+    position: relative;
+}
+
+#todayfeeling {
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#img-cont {
+    display: flex;
+    max-width: 600px;
+    margin: 0 auto;
+    justify-content: center;
+    gap: 15px;
+}
+
+.moodImg {
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.moodImg.active {
+    transform: scale(1.15);
+}
+
+#writeFeeling {
+    width: 100%;
+    border: none;
+    outline: none;
+    resize: none;
+    font-size: 16px;
+    font-family: inherit;
+    min-height: 100px;
+    color: #555;
+}
+
+#writeFeeling::placeholder {
+    color: #999;
+}
+
+#writeBtn {
+    align-self: flex-end;
+    background-color: #FF708C;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.2s;
+}
+
+#writeBtn:hover {
+    background-color: #e55a76;
+}
+
+#mood-result, #write-result {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    gap: 6px;
+    z-index: 10;
+}
+
+.redact {
+    width: 12px;
+    height: 12px;
+    background-color: #FF708C;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.redactBtn {
+    position: absolute;
+    top: 25px;
+    right: 20px;
+    background-color: #FFA2B6;
+    color: #00178F;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.redactBtn:hover {
+    background-color: #FF708C;
+    color: white;
+}
+
+#mood p {
+    margin: 0;
+    padding-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+}
+
+#write p {
+    font-size: 16px;
+    color: #333;
+    padding-top: 10px;
+    overflow-wrap: break-word;
+    word-break: break-all;
+}
+
+#write {
+    display: flex;
+    align-items: flex-start;
+
+}

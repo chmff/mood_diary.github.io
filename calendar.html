@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Календарь</title>
+    <link rel="stylesheet" href="css/calendar.css">
+        <script src="js/calendar.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="top">
+            <h1>mood diary</h1>
+        </div>
+        <div class="bot">
+            <a href="index.html">Записи</a>
+            <a href="stat.html">Статистика</a>
+            <a href="calendar.html">Календарь</a>
+            <!-- <a href="more.html">Больше</a> -->
+        </div>
+    </header>
+
+    <main>
+        <div id="search">
+            <h1>Найти запись</h1>
+            <div class="search-inputs">
+                <input type="text" placeholder="Поиск..." id="searchArea">
+                <button id="searchBtn">Найти</button>
+            </div>
+            <div id="search-cont"></div>
+        </div>
+        <div class="calendar-header">
+            <button id="prevBtn" class="nav-btn"><</button>
+            <h2 id="monthYearTitle">Ноябрь 2026</h2>
+            <button id="nextBtn" class="nav-btn">></button>
+        </div>
+
+        <div class="calendar card">
+            <div class="weekdays">
+                <div>Пн</div>
+                <div>Вт</div>
+                <div>Ср</div>
+                <div>Чт</div>
+                <div>Пт</div>
+                <div>Сб</div>
+                <div>Вс</div>
+            </div>
+            
+            <div class="days-grid" id="daysGrid"></div>
+            <div id="plus-container">
+                <p id="plus-mood">Выберите настроение</p>
+                <div id="plus-img">
+                    <img src="media/VERYHAPPY.png" alt="" class="moodImg">
+                    <img src="media/HAPPY.png" alt="" class="moodImg">
+                    <img src="media/NEUTRAL.png" alt="" class="moodImg">
+                    <img src="media/SAD.png" alt="" class="moodImg">
+                    <img src="media/AWFUL.png" alt="" class="moodImg">
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

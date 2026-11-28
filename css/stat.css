@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f7f7;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+header .top {
+    width: 100%;
+    padding: 15px 20px;
+    text-align: left;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+header .top h1 {
+    margin: 0;
+    font-size: 20px;
+    color: #00178F;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+header .bot {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    padding: 12px 20px;
+    background-color: #fafafa;
+}
+
+header .bot a {
+    text-decoration: none;
+    color: #4B96FF;
+    font-weight: 600;
+    font-size: 15px;
+    transition: color 0.2s;
+}
+
+header .bot a:hover {
+    color: #FF708C;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.stat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding: 20px 10px;
+    
+}
+
+.stat-header h2 {
+    margin: 0;
+    font-size: 20px;
+    color: #00178F;
+}
+
+#stat {
+    background: white;
+    border-radius: 20px;
+}
+
+.nav-btn {
+    background: #A7B5FF;
+    border: 1px solid #eee;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+    cursor: pointer;
+    color: #00178F;
+    font-weight: 600;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: background 0.2s;
+}
+
+.nav-btn:hover {
+    background: #FFA2B6;
+    color: white;
+}
+
+#stat-img img{
+    width: 40px;
+    height: 40px;
+    margin-right: 15px;
+}
+
+.stat-header p {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+    color: #4B96FF;
+}
+
+.col.very-happy{
+    background-color: #FF708C;
+}
+.col.happy{
+    background-color: #FFA2B6;
+}
+.col.neutral{
+    background-color: #A7B5FF;
+}
+.col.sad{
+    background-color: #4B96FF;
+}
+.col.awful{
+    background-color: #00178F;
+
+}
+
+#stat {
+    position: relative;
+}
+
+#stat-img {
+    position: absolute;
+    left: 15px;
+    top: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 400px;
+}
+
+#stat-num {
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    width: calc(100% - 85px);
+    margin-left: 85px;
+    height: 540px;
+    gap: 0;
+    overflow: hidden;
+    position: relative;
+    top: -40px;
+}
+
+.stat-day {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.col {
+    width: 55%;
+    max-width: 25px;
+}
+
+.stat-day span {
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-size: 10px;
+    margin-top: 8px;
+}
+
+.stat-title{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 15px;
+    padding: 20px;
+}
+
+#graphic-filter{
+    padding: 10px 35px 10px 15px;
+    border: 2px solid #333;
+    border-radius: 12px;
+    background-color: white;
+    color: #00178F;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#avg-mood, #overall-day {
+    background-color: #ffffff;
+    border-radius: 24px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#avg-mood h1 {
+    margin: 0;
+    font-weight: 700;
+    color: #333;
+    line-height: 1.3;
+}
+
+.avg-emoji {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.avg-score, #overall-day p {
+    margin: 0;
+    font-size: 48px;
+    font-weight: 400;
+    color: #000;
+    line-height: 1;
+}
+
+#avg-cont {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.no-data-msg {
+    text-align: center;
+    font-size: 18px;
+    color: #999;
+    font-weight: bold;
+    z-index: 10;
+    margin: 0;
+}
+
+@media (max-width: 768px){
+    #stat-img {
+    position: absolute;
+    left: 15px;
+    top: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 400px;
+}
+}
