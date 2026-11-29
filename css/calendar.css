@@ -285,3 +285,89 @@ main {
     padding: 10px;
     border-radius: 10px;
 }
+
+@media (max-width: 480px){
+    .calendar-card{
+        padding: 10px;
+    }
+    .days-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+}
+.day-plus {
+    width: 20px;
+    height: 20px;
+    background: #A7B5FF;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #00178F;
+    font-size: 16px;
+    margin-bottom: 2px;
+}
+.day-mood-img {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 5px;
+}
+#plus-container p {
+    font-size: 12px;
+    font-weight: bold;
+    padding-top: 10px;
+    
+}
+#plus-container{
+    width: 90%;
+    padding: 15px;
+}
+#plus-img{
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    justify-content: center;
+    flex-wrap: wrap
+}
+
+.moodImg {
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+}
+}
+
+@media (min-width:481px) and (max-width: 768px){
+   .days-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+}
+.day-plus {
+    width: 30px;
+    height: 30px;
+    background: #A7B5FF;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #00178F;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+.day-mood-img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 5px;
+}
+#plus-container p {
+    font-size: 16px;
+    font-weight: bold;
+    padding-top: 10px;
+    
+} 
+}

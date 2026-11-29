@@ -253,11 +253,52 @@ main {
 @media (max-width: 768px){
     #stat-img {
     position: absolute;
-    left: 15px;
+    left: 10px;
     top: 250px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    height: 300px;
+}
+#stat-img img{
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
+#graphic-filter{
+    padding: 10px 0 10px 0;
+    border: 2px solid #333;
+    border-radius: 12px;
+    background-color: white;
+    color: #00178F;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 70px;
+}
+#stat-num {
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    width: calc(100% - 65px);
+    margin-left: 65px;
     height: 400px;
+    gap: 0;
+    overflow: hidden;
+    position: relative;
+    top: 0px;
+}
+.col {
+    width: 45%;
+    max-width: 5px;
+}
+.stat-day {
+    flex: 1;
+    min-width: 0;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
 }
 }
