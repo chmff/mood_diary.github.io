@@ -8,7 +8,7 @@ const moodImg = document.querySelectorAll(".moodImg");
 const writeFeeling = document.querySelector("#writeFeeling");
 const writeBtn = document.querySelector("#writeBtn");
 const moodText = document.querySelector("#mood");
-
+// основная логика
 const date = new Intl.DateTimeFormat('ru-RU', {
     day: 'numeric', 
     month: 'long', 
