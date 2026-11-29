@@ -286,7 +286,61 @@ main {
     border-radius: 10px;
 }
 
-@media (max-width: 480px){
+@media (max-width: 376px){
+   .calendar-card{
+        padding: 7px;
+    }
+    .days-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+    width: 100%;
+}
+.day-plus {
+    width: 17px;
+    height: 17px;
+    background: #A7B5FF;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #00178F;
+    font-size: 13px;
+    margin-bottom: 2px;
+}
+.day-mood-img {
+    width: 21px;
+    height: 21px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 2px;
+}
+#plus-container p {
+    font-size: 9px;
+    font-weight: bold;
+    padding-top: 7px;
+    
+}
+#plus-container{
+    width: 80%;
+    padding: 12px;
+}
+#plus-img{
+    display: flex;
+    gap: 7px;
+    margin-top: 12px;
+    justify-content: center;
+    flex-wrap: wrap
+}
+
+.moodImg {
+    width: 42px;
+    height: 42px;
+    cursor: pointer;
+}
+}
+
+@media (min-width: 377px) and (max-width: 480px){
     .calendar-card{
         padding: 10px;
     }
@@ -370,4 +424,53 @@ main {
     padding-top: 10px;
     
 } 
+}
+
+@media (min-width: 1900px){
+    body {
+        font-size: 20px;
+    }
+    main {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+    .top h1{
+        font-size: 32px;
+    }
+    days-grid {
+        gap: 15px;
+    }
+    .day-plus, .day-mood-img{
+        width: 65px;
+        height: 65px;
+        font-size: 28px;
+        margin-bottom: 10px;
+    }
+    .day-number{
+        font-size: 24px;
+    }
+    .moodImg{
+        width: 80px;
+        height: 80px;
+    }
+    button{
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+.search-result-card {
+    font-size: 20px;
+    padding: 20px;
+}
+.search-result-card p{
+    font-size: 18px;
+    line-height: 1.5;
+}
+.search-mood-img{
+    width: 50px;
+    height: 50px;
+}
+.weekdays {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
 }

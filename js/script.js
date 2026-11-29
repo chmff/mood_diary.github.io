@@ -43,8 +43,8 @@ function restoreImages() {
 
 function initMoodImages() {
     let todayKey = `mood_${today.getDate()}_${currentMonth}_${currentYear}`;
-    
     let savedMoodIndex = localStorage.getItem(todayKey);
+
     const moodImg = document.querySelectorAll(".moodImg");
 
     if (savedMoodIndex !== null) {
@@ -179,13 +179,22 @@ function restoreWrite() {
         let counter = document.createElement("span");
         counter.textContent = "0/200";
         writeContainer.appendChild(counter);
+        let p = document.createElement("p");
+        p.textContent = "Вы достигли лимита в 200 символов";
+        p.style.display = "none";
+        writeContainer.appendChild(p);
         newWriteArea.addEventListener("input", () => {
+            if (newWriteArea.value.length > 200){
+                newWriteArea.value = newWriteArea.value.slice(0, 200);
+                counter.style.color = "red";   
+            }
             counter.textContent = `${newWriteArea.value.length}/200`;
             if (newWriteArea.value.length === 200){
                 counter.style.color = "red";
-                let p = document.createElement("p");
-                p.textContent = "Вы достигли лимита в 200 символов";
-                writeContainer.appendChild(p);
+                p.style.display = "block";
+            } else {
+                counter.style.color = "black";
+                p.style.display = "none";
             }
         })
 

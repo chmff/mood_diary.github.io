@@ -289,8 +289,8 @@ main {
     top: 0px;
 }
 .col {
-    width: 45%;
-    max-width: 5px;
+    width: 55%;
+    max-width: 15px;
 }
 .stat-day {
     flex: 1;
@@ -301,4 +301,24 @@ main {
     justify-content: flex-end;
     align-items: center;
 }
+}
+@media (min-width: 1900px){
+    body {
+        font-size: 20px;
+    }
+    main {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+    .top h1{
+        font-size: 32px;
+    }
+    .stat-day span{
+        font-size: 18px;
+        margin-top: 15px;
+    }
+    .col{
+        width: 65%;
+        max-width: 30px;
+    }
 }

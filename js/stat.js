@@ -24,7 +24,7 @@ let currentYear = today.getFullYear();
 
 let moodClasses = ["very-happy", "happy", "neutral", "sad", "awful"];
 
-function stat(filterValue) {;
+function stat(filterValue) {
     monthYearTitle.textContent = `${months[currentMonth]} ${currentYear}`;
 
     const daysInMonth = new Date(currentYear, currentMonth + 1, 0).getDate();

@@ -214,3 +214,22 @@ main {
     transition: transform 0.2s, opacity 0.2s;
 }
 }
+@media (min-width: 1900px){
+    body {
+        font-size: 20px;
+    }
+    main {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+    .top h1{
+        font-size: 32px;
+    }
+    button{
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+    textarea{
+        font-size: 18px;
+    }
+}
