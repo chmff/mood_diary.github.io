@@ -172,7 +172,7 @@ searchBtn.addEventListener("click", function() {
     searchContainer.textContent = "";
 
     if (query === "") {
-        searchContainer.textContent = "Введите дату";
+        searchContainer.textContent = "Введите дату (день числом и месяц словом)";
         return;
     }
 
@@ -199,7 +199,7 @@ searchBtn.addEventListener("click", function() {
     }
 
     if (searchDay === null || searchMonthIndex === null) {
-        searchContainer.textContent = "Некорректная дата";
+        searchContainer.textContent = "Некорректная дата (день число и месяц слово)";
         return;
     }
 

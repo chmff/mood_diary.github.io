@@ -8,7 +8,7 @@ const moodImg = document.querySelectorAll(".moodImg");
 const writeFeeling = document.querySelector("#writeFeeling");
 const writeBtn = document.querySelector("#writeBtn");
 const moodText = document.querySelector("#mood");
-// основная логика
+
 const date = new Intl.DateTimeFormat('ru-RU', {
     day: 'numeric', 
     month: 'long', 
@@ -49,7 +49,7 @@ function initMoodImages() {
 
     if (savedMoodIndex !== null) {
         let index = Number(savedMoodIndex);
-        
+
         moodImg.forEach((img, i) => {
             if (i === index) {
                 img.classList.add('active');
@@ -62,7 +62,6 @@ function initMoodImages() {
         let feelingDesc = document.createElement("p");
         feelingDesc.textContent = moodImagesData[index].text;
         moodText.appendChild(feelingDesc);
-
         for(let i = 0; i < 3; i++){
             let redact = document.createElement("div");
             redact.classList.add("redact");
@@ -88,6 +87,7 @@ function initMoodImages() {
         moodImg.forEach((img, index) => {
             img.addEventListener("click", () => {
                 moodText.textContent = "";
+                moodResult.textContent = "";
 
                 moodImg.forEach(noImg => {
                     if (noImg !== img) {
@@ -103,6 +103,7 @@ function initMoodImages() {
                 feelingDesc.textContent = userMood;
                 moodText.appendChild(feelingDesc);
 
+                let todayKey = `mood_${today.getDate()}_${currentMonth}_${currentYear}`;
                 localStorage.setItem(todayKey, index);
 
                 for(let i = 0; i < 3; i++){

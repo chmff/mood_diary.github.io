@@ -139,7 +139,8 @@ function getAverage(month, year) {
         let savedMood = localStorage.getItem(dateKey);
 
         if(savedMood !== null){
-            sum += Number(savedMood);
+            let moodScore = 5 - Number(savedMood);
+            sum += moodScore;
             count++;
             
         }
