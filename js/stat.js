@@ -134,7 +134,7 @@ function getAverage(month, year) {
 
     let sum = 0;
     let count = 0;
-    for (let day = 1; day < daysInMonth; day++){
+    for (let day = 1; day <= daysInMonth; day++){
         let dateKey = `mood_${day}_${month}_${year}`;
         let savedMood = localStorage.getItem(dateKey);
 
